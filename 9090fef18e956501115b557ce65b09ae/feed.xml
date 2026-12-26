@@ -1,0 +1,838 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Resumen Noticias</title>
+    <link>https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/</link>
+    <atom:link href="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>es-cl</language>
+    <description>Resumen diario de noticias en audio, un episodio por sección (uso personal).</description>
+    <itunes:author>Resumen Noticias</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News"/>
+    <item>
+      <title>26/12/2026 · 07 · Internacional</title>
+      <description>8. Bancos centrales europeos ajustan tasas mientras Wall Street repunta por valores tecnológicos (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-26/07.mp3" length="403559" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-26-07</guid>
+      <pubDate>Sat, 26 Dec 2026 11:07:00 GMT</pubDate>
+      <itunes:title>26/12/2026 · 07 · Internacional</itunes:title>
+      <itunes:duration>00:01:07</itunes:duration>
+      <itunes:season>20261226</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26/12/2026 · 06 · Sociedad</title>
+      <description>6. Movimiento Internacional de Trabajadores critica al oficialismo por movilizaciones (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-26/06.mp3" length="359664" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-26-06</guid>
+      <pubDate>Sat, 26 Dec 2026 11:06:00 GMT</pubDate>
+      <itunes:title>26/12/2026 · 06 · Sociedad</itunes:title>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:season>20261226</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26/12/2026 · 05 · Empresas y Negocios</title>
+      <description>4. Corredora chilena destaca en real estate de Nueva York pese a incertidumbre política (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-26/05.mp3" length="414229" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-26-05</guid>
+      <pubDate>Sat, 26 Dec 2026 11:05:00 GMT</pubDate>
+      <itunes:title>26/12/2026 · 05 · Empresas y Negocios</itunes:title>
+      <itunes:duration>00:01:09</itunes:duration>
+      <itunes:season>20261226</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26/12/2026 · 04 · Energía y Minería</title>
+      <description>3. Anglo American bajo la lupa penal por contaminación en Los Bronces (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-26/04.mp3" length="454349" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-26-04</guid>
+      <pubDate>Sat, 26 Dec 2026 11:04:00 GMT</pubDate>
+      <itunes:title>26/12/2026 · 04 · Energía y Minería</itunes:title>
+      <itunes:duration>00:01:16</itunes:duration>
+      <itunes:season>20261226</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26/12/2026 · 03 · Economía y Finanzas</title>
+      <description>2. Especialistas enjuician impacto del bencinazo de marzo en expectativas económicas (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-26/03.mp3" length="458429" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-26-03</guid>
+      <pubDate>Sat, 26 Dec 2026 11:03:00 GMT</pubDate>
+      <itunes:title>26/12/2026 · 03 · Economía y Finanzas</itunes:title>
+      <itunes:duration>00:01:16</itunes:duration>
+      <itunes:season>20261226</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26/12/2026 · 02 · Política</title>
+      <description>1. Gobierno ordena abrir bocatomas del Mapocho tras asegurar que el agua es rica para el riego (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-26/02.mp3" length="410132" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-26-02</guid>
+      <pubDate>Sat, 26 Dec 2026 11:02:00 GMT</pubDate>
+      <itunes:title>26/12/2026 · 02 · Política</itunes:title>
+      <itunes:duration>00:01:08</itunes:duration>
+      <itunes:season>20261226</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26/12/2026 · 01 · Alertas del día</title>
+      <description>Alto riesgo legal y reputacional para Anglo American en Chile tras investigarse su responsabilidad penal como persona jurídica por la con...
+Impacto macroeconómico negativo derivado del traspaso total de precios del petróleo en marzo, debilitando el consumo interno y las expect...
+Volatilidad en los flujos internacionales de capital hacia Latinoamérica ante el endurecimiento de la política monetaria en Europa y Japó...</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-26/01.mp3" length="256860" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-26-01</guid>
+      <pubDate>Sat, 26 Dec 2026 11:01:00 GMT</pubDate>
+      <itunes:title>26/12/2026 · 01 · Alertas del día</itunes:title>
+      <itunes:duration>00:00:43</itunes:duration>
+      <itunes:season>20261226</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>26/12/2026 · 00 · Índice</title>
+      <description>Alertas del día
+Política
+Economía y Finanzas
+Energía y Minería
+Empresas y Negocios
+Sociedad
+Internacional</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-26/00.mp3" length="223614" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-26-00</guid>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 GMT</pubDate>
+      <itunes:title>26/12/2026 · 00 · Índice</itunes:title>
+      <itunes:duration>00:00:37</itunes:duration>
+      <itunes:season>20261226</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25/12/2026 · 05 · Economía y Finanzas</title>
+      <description>4. Fenómeno climático de El Niño amenaza la reactivación económica y podría restar hasta 0,8 puntos al PIB (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-25/05.mp3" length="481416" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-25-05</guid>
+      <pubDate>Fri, 25 Dec 2026 11:05:00 GMT</pubDate>
+      <itunes:title>25/12/2026 · 05 · Economía y Finanzas</itunes:title>
+      <itunes:duration>00:01:20</itunes:duration>
+      <itunes:season>20261225</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25/12/2026 · 04 · Política</title>
+      <description>3. Conflicto de interés en Enap y advertencias sobre directivos estatales (Medio)
+5. Corte Suprema eleva la presión sobre el Ministerio de Justicia por decretos de rebaja de condenas (Medio)
+8. Editorial y cartas sobre crisis ambiental, daños institucionales y responsabilidad de directorios (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-25/04.mp3" length="1211464" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-25-04</guid>
+      <pubDate>Fri, 25 Dec 2026 11:04:00 GMT</pubDate>
+      <itunes:title>25/12/2026 · 04 · Política</itunes:title>
+      <itunes:duration>00:03:22</itunes:duration>
+      <itunes:season>20261225</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25/12/2026 · 03 · Empresas y Negocios</title>
+      <description>2. Empresariado endurece postura contra Los Bronces y CPC critica actitud de la multinacional (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-25/03.mp3" length="447091" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-25-03</guid>
+      <pubDate>Fri, 25 Dec 2026 11:03:00 GMT</pubDate>
+      <itunes:title>25/12/2026 · 03 · Empresas y Negocios</itunes:title>
+      <itunes:duration>00:01:14</itunes:duration>
+      <itunes:season>20261225</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25/12/2026 · 02 · Energía y Minería</title>
+      <description>1. Gobierno se querella contra Anglo American por Ley de Seguridad del Estado tras contaminación del río Mapocho (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-25/02.mp3" length="457588" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-25-02</guid>
+      <pubDate>Fri, 25 Dec 2026 11:02:00 GMT</pubDate>
+      <itunes:title>25/12/2026 · 02 · Energía y Minería</itunes:title>
+      <itunes:duration>00:01:16</itunes:duration>
+      <itunes:season>20261225</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25/12/2026 · 01 · Alertas del día</title>
+      <description>Riesgo regulatorio y judicial extremo en la minería chilena: La aplicación de la Ley de Seguridad del Estado contra Anglo American por el...
+Impacto macroeconómico de factores climáticos: Las proyecciones de que el fenómeno de El Niño podría restar hasta 0,8 puntos porcentuales...
+Mayor responsabilidad penal y civil para directorios corporativos: El escrutinio sobre la gobernanza y el cumplimiento de las normativas ...</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-25/01.mp3" length="360252" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-25-01</guid>
+      <pubDate>Fri, 25 Dec 2026 11:01:00 GMT</pubDate>
+      <itunes:title>25/12/2026 · 01 · Alertas del día</itunes:title>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:season>20261225</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>25/12/2026 · 00 · Índice</title>
+      <description>Alertas del día
+Energía y Minería
+Empresas y Negocios
+Política
+Economía y Finanzas</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-25/00.mp3" length="185004" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-25-00</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 GMT</pubDate>
+      <itunes:title>25/12/2026 · 00 · Índice</itunes:title>
+      <itunes:duration>00:00:31</itunes:duration>
+      <itunes:season>20261225</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 08 · Tecnología</title>
+      <description>13. Restricciones a criptomonedas, tecnología y ciberseguridad (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/08.mp3" length="155232" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-08</guid>
+      <pubDate>Thu, 24 Dec 2026 11:08:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 08 · Tecnología</itunes:title>
+      <itunes:duration>00:00:26</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 07 · Internacional</title>
+      <description>10. Comercio exterior, aranceles y acuerdos internacionales (Medio)
+11. PIB de EE.UU., situación económica global y mercados (Medio)
+12. Tensiones geopolíticas en Cuba y Medio Oriente (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/07.mp3" length="486418" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-07</guid>
+      <pubDate>Thu, 24 Dec 2026 11:07:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 07 · Internacional</itunes:title>
+      <itunes:duration>00:01:21</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 06 · Economía y Finanzas</title>
+      <description>6. Ultimo IPoM del año y proyecciones del Banco Central para 2027 (Medio)
+8. Diez riesgos geopolíticos para empresas chilenas en 2027 (Medio)
+15. Alzas en combustibles reportadas por Enap (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/06.mp3" length="463860" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-06</guid>
+      <pubDate>Thu, 24 Dec 2026 11:06:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 06 · Economía y Finanzas</itunes:title>
+      <itunes:duration>00:01:17</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 05 · Política</title>
+      <description>4. Presidente Kast pide renuncia al timonel de Enap (Alto)
+5. Protestas y tensiones políticas por contingencia ambiental (Medio)
+17. Debate sobre reforma al INDH y quórum de querellas (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/05.mp3" length="595495" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-05</guid>
+      <pubDate>Thu, 24 Dec 2026 11:05:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 05 · Política</itunes:title>
+      <itunes:duration>00:01:39</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 04 · Empresas y Negocios</title>
+      <description>3. Declaración de CEO de Anglo American ante la Fiscalía (Alto)
+14. Concha y Toro adquiere Zorzal Wines en Argentina (Medio)
+16. Dudas por cobro de IVA a apuestas en línea tras prohibición (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/04.mp3" length="622162" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-04</guid>
+      <pubDate>Thu, 24 Dec 2026 11:04:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 04 · Empresas y Negocios</itunes:title>
+      <itunes:duration>00:01:44</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 03 · Sociedad</title>
+      <description>2. Crisis ambiental en el río Mapocho y llamado a racionamiento (Alto)
+7. Costo de la vida y preocupaciones laborales de los chilenos (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/03.mp3" length="488289" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-03</guid>
+      <pubDate>Thu, 24 Dec 2026 11:03:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 03 · Sociedad</itunes:title>
+      <itunes:duration>00:01:21</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 02 · Energía y Minería</title>
+      <description>1. Clausura temporal de Los Bronces por Sernageomin (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/02.mp3" length="384235" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-02</guid>
+      <pubDate>Thu, 24 Dec 2026 11:02:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 02 · Energía y Minería</itunes:title>
+      <itunes:duration>00:01:04</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 01 · Alertas del día</title>
+      <description>Orden de clausura temporal de Los Bronces y la severa crisis ambiental en el río Mapocho elevan el riesgo regulatorio y operativo para la...
+Riesgo de racionamiento hídrico y cortes de agua potable en la Región Metropolitana derivados de la contaminación por metales pesados, lo...
+Remoción del presidente del directorio de Enap por parte del Ejecutivo tras vincularse con la defensa de ejecutivos de Anglo American, ev...</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/01.mp3" length="263389" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-01</guid>
+      <pubDate>Thu, 24 Dec 2026 11:01:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 01 · Alertas del día</itunes:title>
+      <itunes:duration>00:00:44</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>24/12/2026 · 00 · Índice</title>
+      <description>Alertas del día
+Energía y Minería
+Sociedad
+Empresas y Negocios
+Política
+Economía y Finanzas
+Internacional
+Tecnología</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-24/00.mp3" length="245816" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-24-00</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+      <itunes:title>24/12/2026 · 00 · Índice</itunes:title>
+      <itunes:duration>00:00:41</itunes:duration>
+      <itunes:season>20261224</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23/12/2026 · 07 · Sociedad</title>
+      <description>20. 1,3 millones de personas cayeron en la informalidad en Latinoamérica durante la primera mitad de 2026 (Alto)
+21. Gobierno buscará cambios a la prohibición de las apuestas online (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-23/07.mp3" length="592107" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-23-07</guid>
+      <pubDate>Wed, 23 Dec 2026 11:07:00 GMT</pubDate>
+      <itunes:title>23/12/2026 · 07 · Sociedad</itunes:title>
+      <itunes:duration>00:01:39</itunes:duration>
+      <itunes:season>20261223</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23/12/2026 · 06 · Energía y Minería</title>
+      <description>19. Crisis ambiental de Los Bronces provoca pérdida de US$5.500 millones en valor de Anglo American y dólar cierra cerca de $1.020 (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-23/06.mp3" length="361725" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-23-06</guid>
+      <pubDate>Wed, 23 Dec 2026 11:06:00 GMT</pubDate>
+      <itunes:title>23/12/2026 · 06 · Energía y Minería</itunes:title>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:season>20261223</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23/12/2026 · 05 · Empresas y Negocios</title>
+      <description>13. DP World y Puerto San Antonio concretan millonaria inversión y extienden concesión hasta 2041 (Medio)
+14. Saieh vende el 4,5% de SMU a EuroAmerica pero mantiene el control de la empresa (Medio)
+15. Airbus necesita entregar 90 aviones en 10 días para cumplir su objetivo de 2026 (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-23/05.mp3" length="828642" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-23-05</guid>
+      <pubDate>Wed, 23 Dec 2026 11:05:00 GMT</pubDate>
+      <itunes:title>23/12/2026 · 05 · Empresas y Negocios</itunes:title>
+      <itunes:duration>00:02:18</itunes:duration>
+      <itunes:season>20261223</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23/12/2026 · 04 · Internacional</title>
+      <description>8. Deuda externa de Argentina alcanza un récord de 330.147 millones de dólares (Alto)
+9. Estados Unidos endurece controles para limitar acceso de China a chips avanzados de IA y China sopesa frenar exportación de tierras raras (Alto)
+6. ONU advierte que El Niño seguirá siendo muy intenso y 2027 podría ser el año más cálido registrado (Medio)
+7. Trump se reúne con Eisenkot y dice que apoyaría intervención de Israel en Gaza si Hamás no se desarma (Medio)
+12. Robo de criptomonedas bate récords en 2026 with pérdidas de unos 10.000 millones de dólares (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-23/04.mp3" length="1330651" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-23-04</guid>
+      <pubDate>Wed, 23 Dec 2026 11:04:00 GMT</pubDate>
+      <itunes:title>23/12/2026 · 04 · Internacional</itunes:title>
+      <itunes:duration>00:03:42</itunes:duration>
+      <itunes:season>20261223</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23/12/2026 · 03 · Economía y Finanzas</title>
+      <description>4. Reforma al mercado de capitales es aprobada y empiezan a correr plazos para su implementación (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-23/03.mp3" length="347466" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-23-03</guid>
+      <pubDate>Wed, 23 Dec 2026 11:03:00 GMT</pubDate>
+      <itunes:title>23/12/2026 · 03 · Economía y Finanzas</itunes:title>
+      <itunes:duration>00:00:58</itunes:duration>
+      <itunes:season>20261223</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23/12/2026 · 02 · Política</title>
+      <description>1. Gobierno y Anglo American se enfrentan por datos sobre derrames y Salud advierte sobre río Mapocho (Alto)
+3. La Moneda activa despliegue político por crisis de Los Bronces y Alvarado se reúne con Mas (Alto)
+2. Congreso despacha reajuste del sector público con ampliación de bono a la niñez y capitalización de TVN (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-23/02.mp3" length="1168734" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-23-02</guid>
+      <pubDate>Wed, 23 Dec 2026 11:02:00 GMT</pubDate>
+      <itunes:title>23/12/2026 · 02 · Política</itunes:title>
+      <itunes:duration>00:03:15</itunes:duration>
+      <itunes:season>20261223</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23/12/2026 · 01 · Alertas del día</title>
+      <description>Riesgo regulatorio y reputacional extremo en la minería chilena: La crisis ambiental de Los Bronces genera pérdidas valoradas en US$5.500...
+Fragilidad macroeconómica y laboral en la región: El récord de deuda externa en Argentina (US$330.147 millones) y el incremento de la inf...
+Tensiones geopolíticas y comerciales globales: Las nuevas restricciones de Estados Unidos a la exportación de chips de IA hacia China y l...</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-23/01.mp3" length="449179" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-23-01</guid>
+      <pubDate>Wed, 23 Dec 2026 11:01:00 GMT</pubDate>
+      <itunes:title>23/12/2026 · 01 · Alertas del día</itunes:title>
+      <itunes:duration>00:01:15</itunes:duration>
+      <itunes:season>20261223</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>23/12/2026 · 00 · Índice</title>
+      <description>Alertas del día
+Política
+Economía y Finanzas
+Internacional
+Empresas y Negocios
+Energía y Minería
+Sociedad</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-23/00.mp3" length="224717" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-23-00</guid>
+      <pubDate>Wed, 23 Dec 2026 11:00:00 GMT</pubDate>
+      <itunes:title>23/12/2026 · 00 · Índice</itunes:title>
+      <itunes:duration>00:00:37</itunes:duration>
+      <itunes:season>20261223</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 08 · Sociedad</title>
+      <description>25. Contaminación del Mapocho amenaza fauna y recuperación tardará años (Alto)
+26. Cinco municipios cumplen requisitos para aplazar ingreso a SLEP (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/08.mp3" length="629820" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-08</guid>
+      <pubDate>Tue, 22 Dec 2026 11:08:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 08 · Sociedad</itunes:title>
+      <itunes:duration>00:01:45</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 07 · Energía y Minería</title>
+      <description>22. Crisis ambiental y riesgo de racionamiento de agua por vertimiento en Los Bronces (Alto)
+23. Codelco detiene faenas en Andina y El Teniente por deshielos (Alto)
+24. UE aumenta al 26,6% peso de renovables en 2025 pero debe acelerar (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/07.mp3" length="1013995" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-07</guid>
+      <pubDate>Tue, 22 Dec 2026 11:07:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 07 · Energía y Minería</itunes:title>
+      <itunes:duration>00:02:49</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 06 · Tecnología</title>
+      <description>21. ¿Cómo puede China responder a las nuevas restricciones de EEUU a chips de IA? (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/06.mp3" length="302876" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-06</guid>
+      <pubDate>Tue, 22 Dec 2026 11:06:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 06 · Tecnología</itunes:title>
+      <itunes:duration>00:00:50</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 05 · Empresas y Negocios</title>
+      <description>16. Acciones de Anglo American caen 3,4% en Londres por crisis en Los Bronces (Alto)
+17. CDE se querella contra gerentes de Anglo American por contaminación y ocultamiento (Alto)
+18. Fusión de Los Bronces con Andina se retrasaría por crisis ambiental (Medio)
+19. CPC anuncia cita con la CUT para proponer agenda laboral de empleo (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/05.mp3" length="1263207" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-05</guid>
+      <pubDate>Tue, 22 Dec 2026 11:05:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 05 · Empresas y Negocios</itunes:title>
+      <itunes:duration>00:03:30</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 04 · Internacional</title>
+      <description>10. Brasil arriesga US$2.000 millones en ingresos fiscales en 2027 por reforma tributaria (Alto)
+11. Argentina cae en recesión en medio de economía a dos velocidades (Alto)
+12. Fuga de US$7.000 millones en ETF de bitcoin en Wall Street (Alto)
+13. EEUU revoca visas a vinculados con China por corrupción (Medio)
+14. Oro cae ante temores de inflación y alzas de tasas de la Fed (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/04.mp3" length="1387016" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-04</guid>
+      <pubDate>Tue, 22 Dec 2026 11:04:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 04 · Internacional</itunes:title>
+      <itunes:duration>00:03:51</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 03 · Economía y Finanzas</title>
+      <description>5. Paralización de Los Bronces afectaría hasta 0,5 puntos el PIB (Alto)
+6. CCS anticipa baja en gasto para Navidad y Año Nuevo (Medio)
+7. Dólar cierra a la baja cerca de perder los $1.000 (Medio)
+8. Senado despacha reforma al mercado de capitales (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/03.mp3" length="1119168" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-03</guid>
+      <pubDate>Tue, 22 Dec 2026 11:03:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 03 · Economía y Finanzas</itunes:title>
+      <itunes:duration>00:03:06</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 02 · Política</title>
+      <description>1. Gobierno sufre revés en la Cámara por reajuste y bonos familiares (Alto)
+2. Ejecutivo logra reponer su reforma para ampliar la detención de migrantes (Medio)
+3. Ataque en Cañete rompe racha sin atentados incendiarios (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/02.mp3" length="884357" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-02</guid>
+      <pubDate>Tue, 22 Dec 2026 11:02:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 02 · Política</itunes:title>
+      <itunes:duration>00:02:27</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 01 · Alertas del día</title>
+      <description>Riesgo hídrico y de racionamiento en Santiago: La emergencia no contenida en Los Bronces y la posibilidad de restricciones de agua potabl...
+Fuerte impacto macroeconómico minero: La paralización simultánea de Los Bronces (Anglo American), Andina y El Teniente (Codelco) resta ha...
+Escalada judicial contra la gran minería: La querella criminal del CDE contra ejecutivos de Anglo American por delitos ambientales y ocul...</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/01.mp3" length="318402" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-01</guid>
+      <pubDate>Tue, 22 Dec 2026 11:01:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 01 · Alertas del día</itunes:title>
+      <itunes:duration>00:00:53</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>22/12/2026 · 00 · Índice</title>
+      <description>Alertas del día
+Política
+Economía y Finanzas
+Internacional
+Empresas y Negocios
+Tecnología
+Energía y Minería
+Sociedad</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-22/00.mp3" length="243152" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-22-00</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 GMT</pubDate>
+      <itunes:title>22/12/2026 · 00 · Índice</itunes:title>
+      <itunes:duration>00:00:40</itunes:duration>
+      <itunes:season>20261222</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 08 · Sociedad</title>
+      <description>22. Santiago pierde habitantes y regiones reciben a flujos migratorios internos (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/08.mp3" length="419168" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-08</guid>
+      <pubDate>Mon, 21 Dec 2026 11:08:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 08 · Sociedad</itunes:title>
+      <itunes:duration>00:01:10</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 07 · Energía y Minería</title>
+      <description>20. Gobierno endurece el tono y exige máximas responsabilidades a Anglo American por derrame en Los Bronces (Alto)
+21. Impacto productivo por paralización de Los Bronces se estima en casi US$80 millones (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/07.mp3" length="1091264" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-07</guid>
+      <pubDate>Mon, 21 Dec 2026 11:07:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 07 · Energía y Minería</itunes:title>
+      <itunes:duration>00:03:02</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 06 · Tecnología</title>
+      <description>17. Ciberataque al banco francés Crédit Mutuel Arkéa genera pérdidas de 220 millones de euros (Alto)
+18. EEUU: Senado aprueba control a la venta de chips tras escándalo de Nvidia (Medio)
+19. Bice implementa tecnología NFC en cédulas de identidad para mitigar fraudes financieros (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/06.mp3" length="1260053" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-06</guid>
+      <pubDate>Mon, 21 Dec 2026 11:06:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 06 · Tecnología</itunes:title>
+      <itunes:duration>00:03:30</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 05 · Empresas y Negocios</title>
+      <description>13. Nuevos proyectos de oficinas crecerán en 2027 ante demanda de grandes empresas y trabajo presencial (Medio)
+14. Casinos acuden a tribunales por aplicación de IVA digital a las apuestas online (Medio)
+16. Especial cerezas: baja producción y calidad complican las ventas en el mercado chino (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/05.mp3" length="1231076" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-05</guid>
+      <pubDate>Mon, 21 Dec 2026 11:05:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 05 · Empresas y Negocios</itunes:title>
+      <itunes:duration>00:03:25</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 04 · Internacional</title>
+      <description>11. OTAN se prepara para un 2027 de mayor tensión con Rusia y desafíos de seguridad (Alto)
+12. Colombia aprueba reforma fiscal que eleva impuestos y otorga poderes a De la Espriella (Alto)
+10. Trump comienza 2027 como un presidente debilitado frente a divisiones internas (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/04.mp3" length="1412719" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-04</guid>
+      <pubDate>Mon, 21 Dec 2026 11:04:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 04 · Internacional</itunes:title>
+      <itunes:duration>00:03:55</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 03 · Economía y Finanzas</title>
+      <description>6. La situación económica presiona a los hogares y la morosidad vuelve a crecer al tercer trimestre (Alto)
+7. Encuesta Panel Ciudadano-UDD muestra apoyo a inyección de recursos y dudas sobre gabinete (Medio)
+8. Primera medida de la megarreforma tributaria recauda casi $300 millones (Medio)
+9. Banco Central y los desafíos de la coyuntura económica y la inflación (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/03.mp3" length="1539686" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-03</guid>
+      <pubDate>Mon, 21 Dec 2026 11:03:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 03 · Economía y Finanzas</itunes:title>
+      <itunes:duration>00:04:16</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 02 · Política</title>
+      <description>1. Gobierno anuncia nueva agenda laboral y social enfocada en el desempleo (Alto)
+2. Diputados acumulan más de siete mil atrasos en 2026 según registros de asistencia (Medio)
+3. Debate en el oficialismo por la incorporación del Ministerio del Trabajo al comité político (Medio)
+4. Gobierno activa diálogo estratégico con la Democracia Cristiana tras desmarques oficialistas (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/02.mp3" length="1491233" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-02</guid>
+      <pubDate>Mon, 21 Dec 2026 11:02:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 02 · Política</itunes:title>
+      <itunes:duration>00:04:08</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 01 · Alertas del día</title>
+      <description>Riesgo regulatorio y reputacional extremo en el sector minero chileno: La crisis ambiental desatada por el derrame de metales al río Mapo...
+Deterioro financiero de los hogares y presión sobre la cartera crediticia: El incremento de la morosidad al tercer trimestre del año, con...
+Amenazas crecientes de ciberseguridad en infraestructura financiera crítica: El ciberataque sufrido por el banco francés Crédit Mutuel Ar...</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/01.mp3" length="492063" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-01</guid>
+      <pubDate>Mon, 21 Dec 2026 11:01:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 01 · Alertas del día</itunes:title>
+      <itunes:duration>00:01:22</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>21/12/2026 · 00 · Índice</title>
+      <description>Alertas del día
+Política
+Economía y Finanzas
+Internacional
+Empresas y Negocios
+Tecnología
+Energía y Minería
+Sociedad</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-21/00.mp3" length="246912" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-21-00</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
+      <itunes:title>21/12/2026 · 00 · Índice</itunes:title>
+      <itunes:duration>00:00:41</itunes:duration>
+      <itunes:season>20261221</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20/12/2026 · 05 · Sociedad</title>
+      <description>7. Fiscalía y PDI desarticulan red de crimen organizado en el sindicato Fadechi (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-20/05.mp3" length="322621" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-20-05</guid>
+      <pubDate>Sun, 20 Dec 2026 11:05:00 GMT</pubDate>
+      <itunes:title>20/12/2026 · 05 · Sociedad</itunes:title>
+      <itunes:duration>00:00:54</itunes:duration>
+      <itunes:season>20261220</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20/12/2026 · 04 · Energía y Minería</title>
+      <description>5. Paralización de la mina Los Bronces de Anglo American por 10 días y alerta sanitaria (Alto)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-20/04.mp3" length="369816" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-20-04</guid>
+      <pubDate>Sun, 20 Dec 2026 11:04:00 GMT</pubDate>
+      <itunes:title>20/12/2026 · 04 · Energía y Minería</itunes:title>
+      <itunes:duration>00:01:02</itunes:duration>
+      <itunes:season>20261220</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20/12/2026 · 03 · Economía y Finanzas</title>
+      <description>2. Diego Schalper asume el Ministerio del Trabajo y revisa jornada de 40 horas (Alto)
+3. Ximena Rincón asume en Economía y prepara ley de simplificación (Medio)
+8. Rodrigo Vergara advierte impacto de la política en expectativas económicas (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-20/03.mp3" length="928580" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-20-03</guid>
+      <pubDate>Sun, 20 Dec 2026 11:03:00 GMT</pubDate>
+      <itunes:title>20/12/2026 · 03 · Economía y Finanzas</itunes:title>
+      <itunes:duration>00:02:35</itunes:duration>
+      <itunes:season>20261220</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20/12/2026 · 02 · Política</title>
+      <description>1. Cambio de gabinete del Presidente Kast e incorporación de Chile Vamos (Alto)
+4. Despliegue digital de la izquierda en redes sociales (Medio)
+9. Pablo Longueira critica duramente al sistema judicial (Medio)
+10. Parisi define postura del PDG y plantea subir el IVA (Medio)</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-20/02.mp3" length="1174945" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-20-02</guid>
+      <pubDate>Sun, 20 Dec 2026 11:02:00 GMT</pubDate>
+      <itunes:title>20/12/2026 · 02 · Política</itunes:title>
+      <itunes:duration>00:03:16</itunes:duration>
+      <itunes:season>20261220</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20/12/2026 · 01 · Alertas del día</title>
+      <description>Riesgo regulatorio y operativo en la minería chilena tras la paralización de 10 días de la faena Los Bronces de Anglo American debido a d...
+Inestabilidad laboral y corporativa derivada de la asunción de Diego Schalper en el Ministerio del Trabajo y su intención de revisar la j...
+Vulnerabilidad institucional y gremial expuesta por la desarticulación de una red de crimen organizado en el sindicato Fadechi, con desví...</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-20/01.mp3" length="281101" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-20-01</guid>
+      <pubDate>Sun, 20 Dec 2026 11:01:00 GMT</pubDate>
+      <itunes:title>20/12/2026 · 01 · Alertas del día</itunes:title>
+      <itunes:duration>00:00:47</itunes:duration>
+      <itunes:season>20261220</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20/12/2026 · 00 · Índice</title>
+      <description>Alertas del día
+Política
+Economía y Finanzas
+Energía y Minería
+Sociedad</description>
+      <enclosure url="https://jjbulnes1985.github.io/gmail-news-digest/9090fef18e956501115b557ce65b09ae/2026-12-20/00.mp3" length="175130" type="audio/mpeg"/>
+      <guid isPermaLink="false">resumen-noticias-2026-12-20-00</guid>
+      <pubDate>Sun, 20 Dec 2026 11:00:00 GMT</pubDate>
+      <itunes:title>20/12/2026 · 00 · Índice</itunes:title>
+      <itunes:duration>00:00:29</itunes:duration>
+      <itunes:season>20261220</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
